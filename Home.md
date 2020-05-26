@@ -5,7 +5,7 @@ Welcome to my own jetbot wiki where I would like to provide some tipps!
 linked suppliers located in Germany and/or Switzerland or at least shipping there
 * [NVidia Jetson Nano](https://www.reichelt.com/ch/de/nvidia-jetson-nano-kit-4x-1-4-ghz-4-gb-ram-nvidia-gpu-jetson-nano-kit-p280651.html?CTYPE=0&MWSTFREE=0&PROVID=2788&gclid=CjwKCAjw_LL2BRAkEiwAv2Y3SXOMYgGgYc6hGQ94IkTeO0T45ZQclytucH3a1SDKwUsAnWVKW0uCyhoCO78QAvD_BwE&&r=1)
 * [Adafruit ADA2927 motor driver](https://www.distrelec.ch/de/schritt-und-dc-motor-featherwing-adafruit-2927/p/30139099?track=true&no-cache=true)
-* 2x [Motor, TT form factor and matching wheels](https://www.aliexpress.com/item/32957783068.html?spm=a2g0o.productlist.0.0.262031f1VyXymc&algo_pvid=afe4bc37-1849-4e2b-a01e-82249de1a3e4&algo_expid=afe4bc37-1849-4e2b-a01e-82249de1a3e4-3&btsid=0ab6f82315905318530293903e3b06&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_)
+* 2x [Motor (TT form factor) and matching wheels](https://www.aliexpress.com/item/32957783068.html?spm=a2g0o.productlist.0.0.262031f1VyXymc&algo_pvid=afe4bc37-1849-4e2b-a01e-82249de1a3e4&algo_expid=afe4bc37-1849-4e2b-a01e-82249de1a3e4-3&btsid=0ab6f82315905318530293903e3b06&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_)
 * [Goobay 10.0 QC 3.0 Powerbank 10000 mAh](https://www.conrad.ch/de/p/goobay-10-0-qc-3-0-powerbank-zusatzakku-lipo-10000-mah-1672443.html?gclid=CjwKCAjw_LL2BRAkEiwAv2Y3SVUp22YtHIYSBWQ2NuG1bWjOaObSaSFkaytnDX6KRhxxSpmdpAba1hoCNTsQAvD_BwE&utm_source=google-shopping-de&utm_medium=search&utm_campaign=shopping-online-de&utm_content=shopping-ad_cpc&WT.srch=1&ef_id=CjwKCAjw_LL2BRAkEiwAv2Y3SVUp22YtHIYSBWQ2NuG1bWjOaObSaSFkaytnDX6KRhxxSpmdpAba1hoCNTsQAvD_BwE%3AG%3As)
 *
 *
