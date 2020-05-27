@@ -23,7 +23,7 @@ I like this particular powerbank compared to others, since it features an integr
 * [Power supply, micro USB outlet, rating with 5 V and 2,5 A or higher]()
 I recommend the official Raspberry Pi 3B+ power supply, because it is reliable and really provides 5 V. The Jetson Nano is very sensitive about the input voltage and needs much current, so that an unstable or weak power supply might not work.
 
-* 8x M2x8 screws for attaching the camera and the Jetson Nano board to the chassis
+* 12x M2x8 screws for attaching the camera and the Jetson Nano board to the chassis
 
 * 4x M3x25 screws and nuts for attaching the motors to the chassis
 
