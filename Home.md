@@ -6,7 +6,7 @@ linked suppliers located in Germany and/or Switzerland or at least shipping ther
 
 * [NVidia Jetson Nano](https://www.reichelt.com/ch/de/nvidia-jetson-nano-kit-4x-1-4-ghz-4-gb-ram-nvidia-gpu-jetson-nano-kit-p280651.html?CTYPE=0&MWSTFREE=0&PROVID=2788&gclid=CjwKCAjw_LL2BRAkEiwAv2Y3SXOMYgGgYc6hGQ94IkTeO0T45ZQclytucH3a1SDKwUsAnWVKW0uCyhoCO78QAvD_BwE&&r=1)
 
-* [Jetson Nano Modul IMX219](https://www.ebay.de/itm/Sensor-IMX219-120-FOV-8-Megapixel-3280-2464-Kameramodul-Fur-Jetson-Nano/392393721559?hash=item5b5c7d06d7:g:DkgAAOSwRrNdXt9s)
+* [Jetson Nano camera modul IMX219](https://www.ebay.de/itm/Sensor-IMX219-120-FOV-8-Megapixel-3280-2464-Kameramodul-Fur-Jetson-Nano/392393721559?hash=item5b5c7d06d7:g:DkgAAOSwRrNdXt9s)
 
 * [Adafruit ADA2927 motor driver](https://www.distrelec.ch/de/schritt-und-dc-motor-featherwing-adafruit-2927/p/30139099?track=true&no-cache=true)<br>
 I have also tried to replace the Adafruit motor driver with another one driver actually using the same main IC components - without success. All the Python code is made for the Adafruit motor driver.
