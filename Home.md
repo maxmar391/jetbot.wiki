@@ -6,6 +6,8 @@ linked suppliers located in Germany and/or Switzerland or at least shipping ther
 
 * [NVidia Jetson Nano](https://www.reichelt.com/ch/de/nvidia-jetson-nano-kit-4x-1-4-ghz-4-gb-ram-nvidia-gpu-jetson-nano-kit-p280651.html?CTYPE=0&MWSTFREE=0&PROVID=2788&gclid=CjwKCAjw_LL2BRAkEiwAv2Y3SXOMYgGgYc6hGQ94IkTeO0T45ZQclytucH3a1SDKwUsAnWVKW0uCyhoCO78QAvD_BwE&&r=1)
 
+* [Jetson Nano Modul IMX219](https://www.ebay.de/itm/Sensor-IMX219-120-FOV-8-Megapixel-3280-2464-Kameramodul-Fur-Jetson-Nano/392393721559?hash=item5b5c7d06d7:g:DkgAAOSwRrNdXt9s)
+
 * [Adafruit ADA2927 motor driver](https://www.distrelec.ch/de/schritt-und-dc-motor-featherwing-adafruit-2927/p/30139099?track=true&no-cache=true)<br>
 I have also tried to replace the Adafruit motor driver with another one driver actually using the same main IC components, no success. All the Python code is made for the Adafruit motor driver.
 
@@ -18,9 +20,8 @@ Among the cheapest options, potential wifi issues can be fixed.
 * [Goobay 10.0 QC 3.0 Powerbank 10000 mAh](https://www.conrad.ch/de/p/goobay-10-0-qc-3-0-powerbank-zusatzakku-lipo-10000-mah-1672443.html)<br>
 I like this particular powerbank compared to others, since it features an integrated on/off switch for turning the whole robot on/off and has a quite slim form factor. 
 
-* [Jetson Nano Modul IMX219](https://www.ebay.de/itm/Sensor-IMX219-120-FOV-8-Megapixel-3280-2464-Kameramodul-Fur-Jetson-Nano/392393721559?hash=item5b5c7d06d7:g:DkgAAOSwRrNdXt9s)
-
-* []()
+* [Power supply, micro USB outlet, rating with 5 V and 2,5 A or higher]()
+I recommend the official Raspberry Pi 3B+ power supply, because it is reliable and really provides 5 V. The Jetson Nano is very sensitive about the input voltage and needs much current, so that an unstable or weak power supply might not work.
 
 * 8x M2x8 screws for attaching the camera and the Jetson Nano board to the chassis
 
@@ -41,7 +42,12 @@ Detailed instructions on the generic hardware and software setup can be found on
 
 
 ## Troubleshooting
-If you are working with the jetbot via its web interface and you always lose the wifi connection, try to turn of the power safe mode of the wifi module in the terminal by the command
+
+**Jetson Nano switching off after short time**<br>
+My Jetson Nano switched off shortly after turning it on, for no clear reason. In a first trial, a USB power supply for tablets (rated at 5 V and 2 A) powered my Jetson Nano. In this case, the power supply was problably unable to provide enough current. In a second trial, I tried a no-name power supply rated at 5 V and 3 A. I believe the power supply could not maintain the 5 V output voltage at the high current demand and the supply voltage dropped under some limit critical for the boards function. The Jetson Nano board successfully started using the official Raspberry Pi 3B+ power supply. 
+
+**Loosing the wifi connection**<br>
+When working with the Jetson Nano via its web interface, I have always lost the connection after short time. The problem appeared to originate from the wifi unit entering the low power or power saving mode. If you are experiencing the same issue, try to turn of the power safe mode of the wifi module in the terminal by the command
 
 `sudo iw dev wlan0 set power_save off`
 
