@@ -11,7 +11,8 @@ I have also tried to replace the Adafruit motor driver with another one driver a
 You can also print your own wheels with a 3D printer.
 * [Edimax WLAN-N USB-Stick Nano EW-7811Un](https://www.brack.ch/edimax-wlan-n-usb-stick-nano-ew-7811un-324692?utm_source=google&utm_medium=cpc&utm_campaign=%21cc-pssh%21l-d%21e-g%21t-pla%21k1-it%21z-it_multimedia_channable&utm_term=&adgroup_id=95297775786&ad_type=pla&prod_id=324692&gclid=CjwKCAjw_LL2BRAkEiwAv2Y3SdTM6SGKFKhG4vgVbYxBD2JVMHgMSFacbbXzrMRIMxP2nPe_3cwM2BoCxF8QAvD_BwE&hc_fcv=Xs2XvQKYAtRe9SS9~LgqLjLs09O3Ht--Izzzzzzzz~LgjRFX-2GgWTF-2bzzzzzzzz)<br>
 Among the cheapest options, potential wifi issues can be fixed.
-* [Goobay 10.0 QC 3.0 Powerbank 10000 mAh](https://www.conrad.ch/de/p/goobay-10-0-qc-3-0-powerbank-zusatzakku-lipo-10000-mah-1672443.html?gclid=CjwKCAjw_LL2BRAkEiwAv2Y3SVUp22YtHIYSBWQ2NuG1bWjOaObSaSFkaytnDX6KRhxxSpmdpAba1hoCNTsQAvD_BwE&utm_source=google-shopping-de&utm_medium=search&utm_campaign=shopping-online-de&utm_content=shopping-ad_cpc&WT.srch=1&ef_id=CjwKCAjw_LL2BRAkEiwAv2Y3SVUp22YtHIYSBWQ2NuG1bWjOaObSaSFkaytnDX6KRhxxSpmdpAba1hoCNTsQAvD_BwE%3AG%3As)
+* [Goobay 10.0 QC 3.0 Powerbank 10000 mAh](https://www.conrad.ch/de/p/goobay-10-0-qc-3-0-powerbank-zusatzakku-lipo-10000-mah-1672443.html)<br>
+I like this particular powerbank compared to others, since it features an integrated on/off switch for turning the whole robot on/off and has a quite slim form factor. 
 * [Jetson Nano Modul IMX219](https://www.ebay.de/itm/Sensor-IMX219-120-FOV-8-Megapixel-3280-2464-Kameramodul-Fur-Jetson-Nano/392393721559?hash=item5b5c7d06d7:g:DkgAAOSwRrNdXt9s)
 * []()
 * 8x M2x8 screws for attaching the camera and the Jetson Nano board to the chassis
