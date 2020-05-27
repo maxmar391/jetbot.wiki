@@ -44,7 +44,8 @@ Detailed instructions on the generic hardware and software setup can be found on
 ## Troubleshooting
 
 **Jetson Nano switching off after short time**<br>
-My Jetson Nano switched off shortly after turning it on, for no clear reason. In a first trial, a USB power supply for tablets (rated at 5 V and 2 A) powered my Jetson Nano. In this case, the power supply was problably unable to provide enough current. In a second trial, I tried a no-name power supply rated at 5 V and 3 A. I believe the power supply could not maintain the 5 V output voltage at the high current demand and the supply voltage dropped under some limit critical for the boards function. The Jetson Nano board successfully started using the official Raspberry Pi 3B+ power supply. 
+My Jetson Nano switched off shortly after turning it on, for no clear reason. In a first trial, a USB power supply for tablets (rated at 5 V and 2 A) powered my Jetson Nano. In this case, the power supply was problably unable to provide enough current. In a second trial, I tried a no-name power supply rated at 5 V and 3 A. I believe the power supply could not maintain the 5 V output voltage at the high current demand and the supply voltage dropped under some limit critical for the boards function. The Jetson Nano board successfully started using the official Raspberry Pi 3B+ power supply. Additionally, I activated the low power (5 W instead of 10 W) mode by 
+`sudo nvpmodel -m1`
 
 **Loosing the wifi connection**<br>
 When working with the Jetson Nano via its web interface, I have always lost the connection after short time. The problem appeared to originate from the wifi unit entering the low power or power saving mode. If you are experiencing the same issue, try to turn of the power safe mode of the wifi module in the terminal by the command
