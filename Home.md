@@ -9,7 +9,7 @@ linked suppliers located in Germany and/or Switzerland or at least shipping ther
 * [Jetson Nano Modul IMX219](https://www.ebay.de/itm/Sensor-IMX219-120-FOV-8-Megapixel-3280-2464-Kameramodul-Fur-Jetson-Nano/392393721559?hash=item5b5c7d06d7:g:DkgAAOSwRrNdXt9s)
 
 * [Adafruit ADA2927 motor driver](https://www.distrelec.ch/de/schritt-und-dc-motor-featherwing-adafruit-2927/p/30139099?track=true&no-cache=true)<br>
-I have also tried to replace the Adafruit motor driver with another one driver actually using the same main IC components, no success. All the Python code is made for the Adafruit motor driver.
+I have also tried to replace the Adafruit motor driver with another one driver actually using the same main IC components - without success. All the Python code is made for the Adafruit motor driver.
 
 * 2x [Motor (TT form factor) and matching wheels](https://www.aliexpress.com/item/32957783068.html?spm=a2g0o.productlist.0.0.262031f1VyXymc&algo_pvid=afe4bc37-1849-4e2b-a01e-82249de1a3e4&algo_expid=afe4bc37-1849-4e2b-a01e-82249de1a3e4-3&btsid=0ab6f82315905318530293903e3b06&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_)<br>
 You can also print your own wheels with a 3D printer.
