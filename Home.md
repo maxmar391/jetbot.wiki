@@ -20,7 +20,7 @@ Among the cheapest options, potential wifi issues can be fixed (see troubleshoot
 * [Goobay 10.0 QC 3.0 Powerbank 10000 mAh](https://www.conrad.ch/de/p/goobay-10-0-qc-3-0-powerbank-zusatzakku-lipo-10000-mah-1672443.html)<br>
 I like this particular powerbank compared to others, since it features an integrated on/off switch for turning the whole robot on/off and has a quite slim form factor. 
 
-* [Power supply, micro USB outlet, rating at 5 V and 2.5 A or higher current ](https://www.berrybase.de/raspberry-pi-co/raspberry-pi/stromversorgung/netzteile-fuer-die-steckdose/offizielles-raspberry-pi-micro-usb-netzteil-mit-austauschbarem-ac-stecker-5-1v/2-5a-schwarz?c=348)
+* [Power supply, micro USB outlet, rating at 5 V and 2.5 A or higher current](https://www.berrybase.de/raspberry-pi-co/raspberry-pi/stromversorgung/netzteile-fuer-die-steckdose/offizielles-raspberry-pi-micro-usb-netzteil-mit-austauschbarem-ac-stecker-5-1v/2-5a-schwarz?c=348)<br>
 I recommend the official Raspberry Pi 3 power supply, because it is reliable and really provides 5 V. The Jetson Nano is very sensitive about the input voltage and needs much current, so that an unstable or weak power supply might not work (see troubleshooting).
 
 * 12x M2x8 screws for attaching the camera and the Jetson Nano board to the chassis
