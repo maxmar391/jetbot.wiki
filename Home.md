@@ -1,6 +1,6 @@
 Welcome to my own jetbot wiki where I would like to provide some tipps!
 
-## Bill of materials
+## My bill of materials
 
 linked suppliers located in Germany and/or Switzerland or at least shipping there
 
@@ -23,7 +23,7 @@ I printed my own chassis on a 3D printer, but you can also buy suitable chassis.
 
 
 
-## Tipps
+## Tips
 Detailed instructions on the generic hardware and software setup can be found on the official jetbot github site: https://github.com/NVIDIA-AI-IOT/jetbot
 
 
